@@ -25,7 +25,7 @@ else
    throw new Exception($"User search failed ({result.ReasonPhrase}). Details: {resultContent}");
 }
 ```
-Receive the search request at the API controller
+Handle the search request at the API
 ```c#
 using TypeSearch;
 ...
