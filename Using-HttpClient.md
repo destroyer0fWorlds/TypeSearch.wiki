@@ -14,7 +14,7 @@ POST the search request
 ```c#
 var jsonString = JsonConvert.SerializeObject(searchDefinition);
 var content = new StringContent(jsonString, Encoding.UTF8, "application/json");
-var result = await client.PostAsync(myCoolApp.com/api/users/search, content);
+var result = await client.PostAsync("https://myCoolApp.com/api/users/search", content);
 var resultContent = await result.Content.ReadAsStringAsync();
 if (result.IsSuccessStatusCode)
 {
